@@ -15,7 +15,7 @@ def main() -> None:
             value = int(token)
             if value % 2 == 0:
                 total += value * value
-        out_name = name[:-4] + ".out"
+        out_name = os.path.splitext(name)[0] + ".out"
         with open(os.path.join(out_dir, out_name), "w", encoding="utf-8") as handle:
             handle.write(str(total) + "\n")
 
